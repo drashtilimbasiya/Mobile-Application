@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+<<<<<<< HEAD
+    <style name="Base.Theme.Image_on_click" parent="Theme.Material3.DayNight.NoActionBar">
+=======
+    <style name="Base.Theme.HOME_PAGE" parent="Theme.Material3.DayNight.NoActionBar">
+>>>>>>> ed7286ec5747ccb48b8406473ea1c7f6b93eb88e
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+<<<<<<< HEAD
+    <style name="Theme.Image_on_click" parent="Base.Theme.Image_on_click" />
+=======
+    <style name="Theme.HOME_PAGE" parent="Base.Theme.HOME_PAGE" />
+>>>>>>> ed7286ec5747ccb48b8406473ea1c7f6b93eb88e
+</resources>
